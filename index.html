@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WICKBRO | Участие</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #1a2a3a 0%, #0f1a24 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 32px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            max-width: 500px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .logo {
+            background: #2c3e4e;
+            padding: 16px 20px;
+            text-align: center;
+        }
+        .brand {
+            color: white;
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+        .header {
+            background: #2c3e4e;
+            color: white;
+            padding: 8px 20px 24px;
+            text-align: center;
+        }
+        .header h1 { font-size: 1.8rem; margin-bottom: 8px; }
+        .content { padding: 24px 20px 32px; }
+        .form-group { margin-bottom: 20px; }
+        label {
+            display: block;
+            font-weight: 600;
+            color: #1e2a36;
+            margin-bottom: 8px;
+        }
+        .phone-row {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .phone-row select {
+            width: 100px;
+            padding: 14px 12px;
+            border-radius: 24px;
+            border: 1px solid #cfdfed;
+            background: #fefefe;
+        }
+        select, input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #cfdfed;
+            border-radius: 24px;
+            font-size: 1rem;
+            background: #fefefe;
+        }
+        .btn-submit {
+            background: #2c7da0;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 16px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 40px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn-submit:active {
+            transform: scale(0.98);
+            background: #1f5e7a;
+        }
+        .hint {
+            font-size: 0.7rem;
+            color: #5f7f9e;
+            margin-top: 4px;
+            margin-left: 12px;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #7f8c8d;
+            padding: 16px 20px 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .apk-link {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .apk-link a {
+            display: inline-flex;
+            gap: 8px;
+            background: #eef4fa;
+            padding: 12px 20px;
+            border-radius: 40px;
+            color: #2c7da0;
+            text-decoration: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="logo">
+        <div class="brand">WICKBRO</div>
+    </div>
+    <div class="header">
+        <h1>🎮 Ishtirok</h1>
+        <p>Kazino, ID, telefon va Telegram yuboring</p>
+    </div>
+    <div class="content">
+        <form action="СЮДА_ВСТАВЬТЕ_ВАШ_URL_СКРИПТА" method="POST">
+            <div class="form-group">
+                <label>🎰 Kazino *</label>
+                <select name="casino" required>
+                    <option value="" disabled selected>── Tanlang ──</option>
+                    <option value="LUCKYPARI">LUCKYPARI</option>
+                    <option value="BETJAM">BETJAM</option>
+                    <option value="DBBET">DBBET</option>
+                    <option value="MELBET">MELBET</option>
+                    <option value="FAIRPARI">FAIRPARI</option>
+                    <option value="MOSTBET">MOSTBET</option>
+                    <option value="ULTRAPARI">ULTRAPARI</option>
+                    <option value="COLDBET">COLDBET</option>
+                    <option value="WINWIN">WINWIN</option>
+                    <option value="1XBET">1XBET</option>
+                    <option value="FASTPARI">FASTPARI</option>
+                    <option value="SPINBETTER">SPINBETTER</option>
+                    <option value="XPARIBET">XPARIBET</option>
+                    <option value="BETANDYOU">BETANDYOU</option>
+                    <option value="WOWBET">WOWBET</option>
+                    <option value="JVSPINBET">JVSPINBET</option>
+                </select>
+                <div class="hint">Ishtirok etayotgan kazinoni tanlang</div>
+            </div>
+            <div class="form-group">
+                <label>🎮 ID raqam *</label>
+                <input type="text" name="gameId" inputmode="numeric" placeholder="ID raqam" required>
+                <div class="hint">Faqat raqamlar, kamida 10 xonali</div>
+            </div>
+            <div class="form-group">
+                <label>📞 Telefon raqami *</label>
+                <div class="phone-row">
+                    <select name="countryCode" id="countryCode">
+                        <option value="+7">🇷🇺 +7 (Rossiya)</option>
+                        <option value="+998">🇺🇿 +998 (O‘zbekiston)</option>
+                    </select>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="90 123 45 67" required>
+                </div>
+                <div class="hint">Kodsiz raqamni kiriting, faqat raqamlar</div>
+            </div>
+            <div class="form-group">
+                <label>📱 Telegram @username *</label>
+                <input type="text" name="telegramUser" placeholder="@username" required>
+                <div class="hint">Aloqa uchun @username</div>
+            </div>
+            <button type="submit" class="btn-submit">Arizani yuborish</button>
+        </form>
+        <div class="apk-link">
+            <a href="https://t.me/wickbroapk" target="_blank">📱 Yuklab olish</a>
+        </div>
+    </div>
+    <footer>Maʼlumotlaringiz tashkilotchiga yuboriladi.</footer>
+</div>
+<script>
+    // Небольшой скрипт для объединения кода страны и номера телефона
+    const form = document.querySelector('form');
+    form.addEventListener('submit', function(e) {
+        const countryCode = document.getElementById('countryCode').value;
+        const phoneNumber = document.getElementById('phoneNumber').value;
+        // Удаляем все нецифровые символы из номера
+        const digits = phoneNumber.replace(/\D/g, '');
+        if (countryCode === '+7' && digits.length !== 10) {
+            e.preventDefault();
+            alert('Неверный номер. Для России нужно 10 цифр после +7');
+        } else if (countryCode === '+998' && digits.length !== 9) {
+            e.preventDefault();
+            alert('Noto‘g‘ri raqam. O‘zbekiston uchun koddan keyin 9 ta raqam kerak');
+        } else {
+            // Создаём скрытое поле для полного номера и удаляем исходные
+            const fullPhone = document.createElement('input');
+            fullPhone.type = 'hidden';
+            fullPhone.name = 'phone';
+            fullPhone.value = countryCode + digits;
+            form.appendChild(fullPhone);
+            // Удаляем исходные поля, чтобы они не мешали
+            document.getElementById('countryCode').removeAttribute('name');
+            document.getElementById('phoneNumber').removeAttribute('name');
+        }
+    });
+</script>
+</body>
+</html>
